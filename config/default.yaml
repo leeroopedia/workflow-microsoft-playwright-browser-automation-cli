@@ -1,0 +1,43 @@
+# Default configuration for Playwright Browser Automation CLI
+#
+# Browser settings
+browser: chromium          # chromium | firefox | webkit
+headless: true             # Run in headless mode for capture commands
+
+# Context options
+viewport:
+  width: 1280
+  height: 720
+color_scheme: null         # light | dark | null (system default)
+device: null               # Device name for emulation (e.g., "iPhone 13 Pro")
+locale: null               # Language/locale (e.g., "en-US")
+timezone: null             # Timezone ID (e.g., "America/New_York")
+geolocation: null          # { latitude: float, longitude: float }
+user_agent: null           # Custom user agent string
+ignore_https_errors: false
+
+# Proxy settings
+proxy:
+  server: null             # Proxy server URL (e.g., "http://myproxy:3128")
+  bypass: null             # Comma-separated domains to bypass
+
+# Screenshot defaults
+screenshot:
+  full_page: false
+  format: png              # png | jpeg
+  quality: null            # JPEG quality (0-100), only for jpeg format
+  wait_for_selector: null  # CSS selector to wait for before capture
+  wait_for_timeout: null   # Milliseconds to wait before capture
+
+# PDF defaults
+pdf:
+  format: Letter           # Letter | Legal | Tabloid | Ledger | A0-A6
+
+# Storage / authentication
+storage:
+  load_path: null          # Path to load auth state from
+  save_path: null          # Path to save auth state to
+
+# Timeouts
+timeout: 30000             # Default action timeout in milliseconds
+navigation_timeout: 30000  # Navigation timeout in milliseconds

@@ -1,0 +1,5 @@
+# Example URL list for batch screenshot capture
+# Lines starting with # are ignored
+https://example.com
+https://playwright.dev
+https://github.com
